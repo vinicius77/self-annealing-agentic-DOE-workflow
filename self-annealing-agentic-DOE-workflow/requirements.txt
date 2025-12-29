@@ -1,0 +1,63 @@
+# ===========================================
+# AGENTIC WORKSPACE DEPENDENCIES
+# ===========================================
+# Install with: pip install -r requirements.txt
+
+# Core AI/LLM
+anthropic>=0.40.0
+openai
+cohere
+google-genai>=1.0.0
+
+# Google Services
+google-auth>=2.36.0
+google-auth-oauthlib>=1.2.0
+google-api-python-client>=2.160.0
+gspread>=6.1.0
+
+# Vector DB & RAG
+pinecone-client
+
+# Web Scraping & Automation
+apify-client>=1.8.0
+beautifulsoup4>=4.12.0
+playwright>=1.49.0
+httpx>=0.28.0
+requests>=2.32.0
+html2text>=2024.2.0
+selenium>=4.15.0
+
+# Data Processing
+pandas>=2.2.0
+Pillow>=11.0.0
+numpy>=1.26.0
+openpyxl>=3.1.0
+
+# Computer Vision
+mediapipe>=0.10.0
+opencv-python>=4.9.0
+
+# Infrastructure
+modal>=0.73.0
+python-dotenv>=1.0.0
+
+# Airtable
+pyairtable>=2.1.0
+
+# Data validation
+jsonschema>=4.20.0
+
+# Logging & monitoring
+loguru>=0.7.0
+
+# CLI tools
+click>=8.1.0
+rich>=13.0.0
+tqdm>=4.66.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# Type hints
+types-requests>=2.31.0
